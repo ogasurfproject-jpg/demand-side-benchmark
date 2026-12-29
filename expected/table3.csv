@@ -1,0 +1,7 @@
+"System, Quantity",>2x,>10x,>50x,Scored n
+"GPT-4o (original), full span",23,8,2,27
+"GPT-4o (original), headline range",5,0,0,9
+"GPT-5.5 (re-run), full span",36,17,4,39
+"GPT-5.5 (re-run), headline range",20,0,0,31
+"Gemini 2.5 Flash (original), full span",31,18,7,33
+"Gemini 2.5 Flash (original), headline range",20,0,0,27

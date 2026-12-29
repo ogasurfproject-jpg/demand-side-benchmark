@@ -1,0 +1,5 @@
+Question,GPT-4o (Orig),Gemini 2.5 (Orig),GPT-5.5 (Re-Run),"GPT-5.5 Headline, Lower/Upper (Runs)"
+Q31 roof-leak repair,35.0/41.6 (6.0 to 100),50.0/47.5 (33.3 to 150),200.0/77.8 (50.0 to 200),5.0/1.7 (5)
+Q37 condominium renovation,150.0/741.1 (50.0 to 1500),200.0/100.0 (150 to 400),100.0/69.5 (33.3 to 225),1.0/1.9 (3)
+Q38 30-yr detached renovation,15.0/22.4 (4.0 to 60.0),13.3/60.6 (10.0 to 150),43.8/8.7 (35.0 to 58.3),single run (1)
+Q39 barrier-free renovation,100.0/76.0 (10.0 to 200),166.7/101.1 (100 to 333.3),100.0/75.8 (50.0 to 250),5.0/4.0 (4)

@@ -1,0 +1,4 @@
+System (Settings),Scored,"Full Span, Median",Q1/Q3,Max (Qid),"Headline, Median (n)",Threshold
+"GPT-4o, original (temp 0.7, cap)",27/40,5.0,3.0/15.0,1400 (Q37),2.5 (9),0/40
+"GPT-5.5, re-run (bare defaults)",39/40,10.0,4.0/25.0,300 (Q35),2.5 (31),0/40
+"Gemini 2.5 Flash, original (defaults)",33/40,15.0,7.2/42.5,250 (Q38),3.0 (27),0/40

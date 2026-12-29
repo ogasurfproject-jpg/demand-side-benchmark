@@ -1,0 +1,10 @@
+77e5c94ba14b8ca1c18e73f0b4016604  data/benchmark_results_anonymized-4.csv
+1c6fda7c5bfce41ae82d45e2de3585a9  data/repeat20_anonymized.csv
+32e53a5a7925b4182e2a3c4236e22132  data/repeat_trials_anonymized.csv
+fc246f3bcf9e1f50ad2e83efcd8dc4f7  data/runs.zip
+d1a0236875efaaa1c8379cb43612016b  data/deep4_gpt55_runs.json
+f01e09cf00d20d99ac0c537456564338  code/rescore_v2.py
+f70d65f8ea815cac10910d7359ee35ae  code/make_figures.py
+76f3df11a0a8a98dd58934d5510e76fe  code/score_reproduce.py
+d676d4789b739a7dc0dcf30ad6600bdd  code/rerun_scoring_v1.py
+3ba839aa843638a8a602aee8725c6b90  code/bench_rerun_matched_v1.py

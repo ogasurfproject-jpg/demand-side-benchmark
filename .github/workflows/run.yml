@@ -1,0 +1,48 @@
+name: The paper's tables
+
+# Runs the one command of this repository on machines that have never seen it, with the oldest and a current Python,
+# and on Linux with the network cut after the installation.
+
+on:
+  push:
+    branches: [main]
+  pull_request: {}
+  workflow_dispatch: {}
+  schedule:
+    - cron: "37 5 1 * *"
+
+permissions:
+  contents: read
+
+jobs:
+  run:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: ubuntu-24.04, python: "3.8", figures: "no" }
+          - { os: ubuntu-latest, python: "3.13", figures: "yes" }
+          - { os: macos-latest, python: "3.13", figures: "yes" }
+          - { os: windows-latest, python: "3.13", figures: "no" }
+    runs-on: ${{ matrix.os }}
+    continue-on-error: true   # first run only: see every machine before the badge counts
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: matplotlib, the version of the paper
+        if: matrix.figures == 'yes'
+        run: python -m pip install --quiet matplotlib==3.10.9
+      - name: Five tables (network cut)
+        if: runner.os == 'Linux'
+        run: sudo unshare --net -- sudo -u "$USER" env "PATH=$PATH" python3 run.py
+      - name: Five tables
+        if: runner.os != 'Linux'
+        run: python run.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: output-${{ matrix.os }}-py${{ matrix.python }}
+          path: output/

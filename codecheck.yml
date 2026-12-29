@@ -1,0 +1,25 @@
+---
+version: https://codecheck.org.uk/spec/config/2.0/
+
+manifest:
+  - file: output/table1.csv
+    comment: "Table 1: full span and headline range, 40 questions, one answer per model"
+  - file: output/table2.csv
+    comment: "Table 2: the figures in the answers by type"
+  - file: output/table3.csv
+    comment: "Table 3: distribution of the spans"
+  - file: output/table4.csv
+    comment: "Table 4: four questions, five answers each"
+  - file: output/table5.csv
+    comment: "Table 5: twenty questions, five answers each"
+  - file: output/figure1.png
+    comment: "Figure 1: median span by model (needs matplotlib)"
+  - file: output/figure2.png
+    comment: "Figure 2: headline ranges across five runs, GPT-5.5 (needs matplotlib)"
+
+paper:
+  title: "A Demand-Side Benchmark for Consumer-Facing Construction Cost Questions: Price-Figure Span, Output Consistency, and the Case for a Verifiable Reference Layer"
+  authors:
+    - name: Toshikatsu Oga
+      ORCID: 0009-0000-9180-903X
+  reference: https://doi.org/10.3390/iic2040015

@@ -1,0 +1,10 @@
+,GPT-4o (Orig),Gemini 2.5 (Orig),GPT-5.5 (Re-Run)
+Questions with computable span SD,14/20,19/20,19/20
+Questions with span SD above zero,14/20,18/20,19/20
+Span SD range across questions,0.29 to 34.2,0.0 to 97.6,0.25 to 26.2
+Questions with a headline range in 2+ runs,7/20,17/20,20/20
+"Lower endpoint ratio, median",1.6,2.0,1.29
+"Upper endpoint ratio, median",1.67,1.67,1.23
+"Overlap of the runs' headline ranges, median",0.25,0.33,0.61
+Questions where all runs share a common price,5,14,19
+Questions with both endpoints within 1.5x,2,4,15
