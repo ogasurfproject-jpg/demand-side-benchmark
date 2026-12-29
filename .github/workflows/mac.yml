@@ -1,0 +1,29 @@
+name: The paper's tables, on a Mac
+
+# The same command as run.yml, on a Mac. By hand only: GitHub sometimes has no Mac to lend, and a run that waits for one
+# ends red without having run anything.
+
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  run:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: matplotlib, the version of the paper
+        run: python -m pip install --quiet matplotlib==3.10.9
+      - name: Five tables
+        run: python run.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: output-macos-latest-py3.13
+          path: output/
