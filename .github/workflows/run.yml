@@ -25,7 +25,6 @@ jobs:
           - { os: macos-latest, python: "3.13", figures: "yes" }
           - { os: windows-latest, python: "3.13", figures: "no" }
     runs-on: ${{ matrix.os }}
-    continue-on-error: true   # first run only: see every machine before the badge counts
     steps:
       - uses: actions/checkout@v4
         with:
